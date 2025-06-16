@@ -6,15 +6,19 @@ git clone https://github.com/Lejlaa00/Apopulis.git
 
 **2. Web aplikacija:**
 
-- Odpri terminal in pojdi v mapo **backend**:
-     cd backend
-     npm install
-     npm start
+Odpri terminal in pojdi v mapo **backend**:
+ ```
+cd backend
+npm install
+npm start
+ ```
 
-- Odpri terminal in pojdi v mapo **frontend**:
-    cd frontend
-    npm install
-    npm start
+Odpri terminal in pojdi v mapo **frontend**:
+ ```
+cd frontend
+npm install
+npm start
+ ```
 
 **3. Desktop aplikacija:**
 
@@ -22,7 +26,7 @@ Odpri mapo **desktop-app** v poljubnem urejevalniku kode, ki podpira Kotlin in C
 Poišči datoteko Main.kt
 Zaženi aplikacijo z ukazom za zagon
 
-Ob zagonu, aplikacija bo dostopna na https://localhost:3000/
+Ob zagonu, aplikacija bo dostopna na https://localhost:3000/, backend teče na portu 5000.
 
 **4. Prijava v sistem**
 
