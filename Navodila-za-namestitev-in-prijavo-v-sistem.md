@@ -1,4 +1,4 @@
-### 🔧 Namestitev - lokalno okolje
+#🔧 Namestitev - lokalno okolje
 
 **1. Kloniraj repozitorije:**
 
