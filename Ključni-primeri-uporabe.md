@@ -36,7 +36,7 @@
 **Koraki:**
 1. Odpri novico.  
 2. Vnesi komentar v predvideno polje in klikni »Pošlji«.  
-3. Klikni ikono srčka za označitev kot všečkano.  
+3. Klikni ikono like za označitev kot všečkano.  
 
 **Rezultat:** Komentar je objavljen pod novico, novica pa označena kot všečkano.
 
@@ -45,7 +45,7 @@
 
 **Kaj želi uporabnik:** Shraniti pomembne novice za kasnejše branje.  
 **Koraki:**
-1. Klikni na ikono »Bookmark« poleg novice.  
+1. Klikni na ikono »zvezdica« poleg novice.  
 2. Novico poišči kasneje v zavihku »Shranjene«.  
 
 **Rezultat:** Novica je shranjena v uporabnikovem profilu za hiter dostop.
