@@ -1,6 +1,6 @@
 ## 🔧 Namestitev - lokalno okolje
 
-### **1. Kloniraj repozitorije:**
+**1. Kloniraj repozitorije:**
 
 git clone https://github.com/Lejlaa00/Apopulis.git
 
