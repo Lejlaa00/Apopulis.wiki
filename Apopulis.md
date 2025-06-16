@@ -30,7 +30,9 @@ Projekt je bil razvit kot medpredmetna rešitev, ki povezuje znanja iz:
 ### 👥 Ekipa
 
 Mentor: Borko Bošković
+
 Ime skupine: I.K.L
+
 Vodja projekta: Lejla Gutić
 
 | Član                 | Vloga                                      |
