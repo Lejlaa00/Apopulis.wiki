@@ -2,7 +2,7 @@ Dobrodošli v uradnem Wiki prostoru projekta **Apopulis**, ki je bil razvit v ok
 
 ![Apopulis_logo](https://github.com/Lejlaa00/Apopulis/blob/f38cdd0c568d40021a8a531b270196a16f67305d/Images/Apopulis_logo.png)
 
-[🔗 Repository] (https://github.com/Lejlaa00/Apopulis.git)
+🔗 [Ogled repozitorija] (https://github.com/Lejlaa00/Apopulis.git)
 
 --- 
 
@@ -26,7 +26,6 @@ Projekt je bil razvit kot medpredmetna rešitev, ki povezuje znanja iz:
 - **Principov programskih jezikov**
 
 
-
 ### 👥 Ekipa
 
 Mentor: Borko Bošković
@@ -40,7 +39,6 @@ Vodja projekta: Lejla Gutić
 | **Lejla Gutić**      | lejla.gutic@student.um.si                  |
 | **Ivana Ilić**       | ivana.ilic@student.um.si                   |
 | **Kenan Kravić**     | kenan.kravic@student.um.si                 |
-
 
 
 ### 📌 Več informacij najdete v posameznih sekcijah Wiki dokumentacije:
