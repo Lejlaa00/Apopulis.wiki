@@ -1,10 +1,10 @@
 ## 🔧 Namestitev - lokalno okolje
 
-**1. Kloniraj repozitorije:**
+### **1. Kloniraj repozitorije:**
 
 git clone https://github.com/Lejlaa00/Apopulis.git
 
-**2. Web aplikacija:**
+### **2. Web aplikacija:**
 
 Odpri terminal in pojdi v mapo **backend**:
  ```
@@ -20,7 +20,7 @@ npm install
 npm start
  ```
 
-**3. Desktop aplikacija:**
+### **3. Desktop aplikacija:**
 
 Odpri mapo **desktop-app** v poljubnem urejevalniku kode, ki podpira Kotlin in Compose Desktop
 Poišči datoteko Main.kt
@@ -28,7 +28,7 @@ Zaženi aplikacijo z ukazom za zagon
 
 Ob zagonu, aplikacija bo dostopna na https://localhost:3000/, backend teče na portu 5000.
 
-**4. Prijava v sistem**
+### **4. Prijava v sistem**
 
 Ob prvem obisku aplikacije **registracija ni obvezna** – vsi obiskovalci lahko brez prijave **prebirajo javno dostopne novice**.
 
