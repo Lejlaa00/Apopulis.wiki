@@ -1,4 +1,3 @@
-# Projektne specifikacije
 ## 1.1 Namen dokumenta
 Ta dokument opredeljuje programske zahteve za mobilno in spletno aplikacijo za agregacijo novic. Aplikacija uporabnikom omogoča pregled aktualnih novic, razvrščenih po različnih kriterijih, ter prikazuje statistične podatke povezane z interakcijami uporabnikov ( število komentarjev, všečkov).
 
