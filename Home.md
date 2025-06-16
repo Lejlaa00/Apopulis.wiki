@@ -46,8 +46,7 @@ Vodja projekta: Lejla Gutić
 
 ## 📌 Več informacij najdete v posameznih sekcijah Wiki dokumentacije:
 
-- []()
-- []()
-- []()
-- []()
-- []()
+- [Projektne specifikacije](https://github.com/Lejlaa00/Apopulis/wiki/Projektne-specifikacije)
+- [Navodila za namestitev in prijavo v sistem](https://github.com/Lejlaa00/Apopulis/wiki/Navodila-za-namestitev-in-prijavo-v-sistem)
+- [Ključni primeri uporabe](https://github.com/Lejlaa00/Apopulis/wiki/Ključni-primeri-uporabe)
+- [Dokumentacija izvedenih lastnosti](https://github.com/Lejlaa00/Apopulis/wiki/Dokumentacija-izvedenih-lastnosti)
