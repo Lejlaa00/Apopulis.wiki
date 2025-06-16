@@ -8,6 +8,7 @@ Dobrodošli v uradnem Wiki prostoru projekta **Apopulis**, ki je bil razvit v ok
 
 🔗 [Ogled repozitorija](https://github.com/Lejlaa00/Apopulis.git)
 
+---
 
 ## 🎯 O projektu
 
