@@ -1,4 +1,4 @@
-## Apopulis
+# Apopulis
 
 Dobrodošli v uradnem Wiki prostoru projekta **Apopulis**, ki je bil razvit v okviru študijskega programa **Računalništvo in informatika** na **Fakulteti za elektrotehniko, računalništvo in informatiko**.
 
