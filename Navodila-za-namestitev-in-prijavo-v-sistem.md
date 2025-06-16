@@ -27,7 +27,7 @@ Odpri mapo **desktop-app** v poljubnem urejevalniku kode, ki podpira Kotlin in C
 Poišči datoteko Main.kt
 Zaženi aplikacijo z ukazom za zagon
 
-Ob zagonu, aplikacija bo dostopna na https://localhost:3000/, backend teče na portu 5000.
+Ob zagonu, aplikacija bo dostopna na https://localhost:3000/, backend teče na portu 5001.
 
 ### **4. Prijava v sistem**
 
