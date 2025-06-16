@@ -2,7 +2,7 @@ Dobrodošli v uradnem Wiki prostoru projekta **Apopulis**, ki je bil razvit v ok
 
 ![Apopulis_logo](https://github.com/Lejlaa00/Apopulis/blob/f38cdd0c568d40021a8a531b270196a16f67305d/Images/Apopulis_logo.png)
 
-### [🔗 Repository] (https://github.com/Lejlaa00/Apopulis.git)
+[🔗 Repository] (https://github.com/Lejlaa00/Apopulis.git)
 
 --- 
 
