@@ -1,8 +1,7 @@
 Dobrodošli v uradnem Wiki prostoru projekta **Apopulis**, ki je bil razvit v okviru študijskega programa **Računalništvo in informatika** na **Fakulteti za elektrotehniko, računalništvo in informatiko**.
-
-![Apopulis_logo](https://github.com/Lejlaa00/Apopulis/blob/f38cdd0c568d40021a8a531b270196a16f67305d/Images/Apopulis_logo.png)
-
 🔗 [Ogled repozitorija](https://github.com/Lejlaa00/Apopulis.git)
+
+![Apopulis_logo](https://github.com/Lejlaa00/Apopulis/blob/347598a9ee32a4165962cae47d2a3db206bbc90a/Images/Apopulis_logo.png)
 
 --- 
 
