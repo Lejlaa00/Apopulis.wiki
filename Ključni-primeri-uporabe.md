@@ -22,12 +22,13 @@
 
 ### 3. Brskanje po novicah
 
-**Kaj želi uporabnik:** Pregledovati in odpirati novice iz različnih virov.  
+**Kaj želi uporabnik:** Poiskati novice po ključnih besedah s pomočjo iskalne vrstice.  
 **Koraki:**
-1. Pomikaj se po seznamu novic na domači strani ali v kategorijah.  
-2. Klikni na posamezno novico za ogled podrobnosti.  
+1. Vnesi iskani izraz v iskalno vrstico (npr. »umetna inteligenca«).  
+2. Rezultati se samodejno prikažejo med vnosom iskalnega niza.  
+3. Iz seznama rezultatov izberi želeno novico za ogled podrobnosti.  
 
-**Rezultat:** Uporabnik lahko bere celotno vsebino novice z metapodatki (čas, vir, kategorija).
+**Rezultat:** Prikažejo se novice, ki ustrezajo iskani ključni besedi. Uporabnik lahko odpre celotno vsebino posamezne novice.
 
 
 ### 4. Dodajanje komentarja in všečkanje
@@ -35,8 +36,8 @@
 **Kaj želi uporabnik:** Sodelovati v razpravi in izraziti mnenje o novici.  
 **Koraki:**
 1. Odpri novico.  
-2. Vnesi komentar v predvideno polje in klikni »Pošlji«.  
-3. Klikni ikono like za označitev kot všečkano.  
+2. Vnesi komentar v predvideno polje in klikni »Comment«.  
+3. Klikni ikono »like« za označitev kot všečkano.  
 
 **Rezultat:** Komentar je objavljen pod novico, novica pa označena kot všečkano.
 
