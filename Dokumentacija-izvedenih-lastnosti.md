@@ -1,4 +1,4 @@
-### Registracija
+## Registracija
 - **Namen implementacije:** Omogočiti varen dostop do sistema, ustvarjanje osebnega računa, s katerim lahko uporabljajo dodatne funkcionalnosti (všečkanje, komentarji, personalizacija…).
 
 - **Način implementacije:**
