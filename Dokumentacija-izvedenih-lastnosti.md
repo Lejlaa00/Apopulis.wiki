@@ -43,7 +43,7 @@ Prijavljen uporabnik vnese komentar pod novico in klikne **“Pošlji”**. Kome
 
 
 ### Zeznamki
-- **Namen implementacije:** Uporabnikom omogočiti shranjevanje priljubljenih novic za kasnejši ogled, tudi brez internetne povezave.
+- **Namen implementacije:** Uporabnikom omogočiti shranjevanje priljubljenih novic za kasnejši ogled.
 
 - **Način implementacije:**
 Gumb za zaznamek se nahaja v komponenti NewsItem.js in pošlje zahtevek na **POST /api/bookmarks/:newsId** z JWT tokenom. Backend shrani povezavo med uporabnikom in novico v zbirko bookmarks.
@@ -51,6 +51,32 @@ Frontend prikazuje zaznamovane novice prek GET /api/bookmarks in dodatno shranju
 
 - **Način uporabe:**
 Prijavljen uporabnik klikne ikono zaznamka pri novici. Novico si kasneje lahko ogleda v zavihku **»Priljubljene«**.
+
+
+
+### Pretvorba besedila v govor (Text-to-Speech)
+- **Namen implementacije:** Omogočiti uporabnikom poslušanje vsebine novice namesto branja – koristno za slabovidne, multitasking ali udobnejšo porabo vsebin.
+
+- **Način implementacije:**
+Funkcionalnost je implementirana v komponenti NewsDetail.js z uporabo Web Speech API. Ob kliku na gumb  aplikacija sproži **speechSynthesis.speak()** s tekstom novice.
+Ob še enom kliku na gumb se predvajanje prekine z **speechSynthesis.cancel()**.
+
+- **Način uporabe:**
+Uporabnik odpre podrobnosti novice in klikne na gumb za poslušanje. Besedilo se prebere naglas. Predvajanje lahko kadarkoli prekine.
+
+
+
+### Priporočene novice
+- **Namen implementacije:** Uporabnikom prikazati vsebine, ki temeljijo na njihovih interesih, ogledih in interakcijah – z namenom večje relevantnosti in boljše uporabniške izkušnje.
+
+- **Način implementacije:**
+Po kliku na novico, backend poleg podrobnosti novice vrne še seznam priporočenih člankov prek GET zahtevka. Algoritem temelji na preteklih ogledih, **kategorijah, ključnih besedah in interakcijah uporabnika**.
+Komponenta NewsDetail.js prikaže priporočene novice pod aktivno novico, če je uporabnik prijavljen.
+
+- **Način uporabe:**
+Prijavljen uporabnik klikne na poljubno novico in pod njenim vsebinskim opisom se prikaže razdelek **»Novice za tebe«** s priporočili, ki jih lahko odpre z enim klikom.
+
+
 
 
 
