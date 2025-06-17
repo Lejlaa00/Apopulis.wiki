@@ -2,10 +2,7 @@
 - **Namen implementacije:** Omogočiti varen dostop do sistema, ustvarjanje osebnega računa, s katerim lahko uporabljajo dodatne funkcionalnosti (všečkanje, komentarji, personalizacija…).
 
 - **Način implementacije:**
-Na frontend strani smo implementirali obrazec v React komponenti Register.js, ki prek fetch() pošlje podatke na backend na naslov POST /api/users/register.
-Backend preveri, ali e-pošta že obstaja, zgošči geslo z **bcrypt** in shrani uporabnika v **MongoDB**.
-Po uspešni registraciji backend ustvari **JWT token**, ki se uporabniku pošlje kot **Authorization header**.
-Frontend nato ob vsaki naslednji zahtevi vključuje ta token za preverjanje pristnosti (npr. pri GET /api/users/profile).
+Obrazec v Register.js pošlje podatke na POST /api/users/register. Backend preveri e-pošto, shrani uporabnika v **MongoDB** in vrne **JWT token** v Authorization headerju. Token se uporablja za nadaljnje zahtevke.
 
 - **Način uporabe:**
 Uporabnik klikne na sidemenu opcijo “Register”, vnese svoje podatke in klikne “Register”. Po registraciji te aplikacija samodejno preusmeri na stran za prijavo.
@@ -16,34 +13,35 @@ Uporabnik klikne na sidemenu opcijo “Register”, vnese svoje podatke in klikn
 - **Namen implementacije:** Omogočiti obstoječim uporabnikom varen dostop do sistema z uporabo e-pošte in gesla, ter omogočiti uporabo funkcionalnosti, ki zahtevajo prijavo.
 
 - **Način implementacije:**
-Na frontend strani smo implementirali obrazec za prijavo v React komponenti Login.js, ki prek fetch() pošlje podatke (e-pošto in geslo) na backend na naslov POST /api/users/login.
-Backend preveri pravilnost e-pošte in gesla (prek **bcrypt.compare**). Če so podatki veljavni, se generira **JWT token**, ki se uporabniku vrne v Authorization headerju.
-Frontend shrani token in ga dodaja v Authorization header pri vsakem prihodnjem zahtevku do zaščitenih API-jev (npr. GET /api/users/profile, POST /api/comments, ipd.).
+Obrazec v Login.js pošlje podatke na POST /api/users/login. Backend preveri prijavo, vrne **JWT token**, ki ga frontend shrani in pošilja v **Authorization headerju** pri zaščitenih API-jih.
 
 - **Način uporabe:**
 Uporabnik klikne na možnost “Login” v navigaciji, vnese e-poštni naslov in geslo ter klikne “Login”.
 Po uspešni prijavi je preusmerjen na glavno stran ali osebni profil. Uporabniški token ostane shranjen za trajanje seje.
-
-
 
 
 ### Vščkanje novic
 - **Namen implementacije:** Omogočiti uporabnikom izražanje mnenja o posamezni novici z všečkom ali ne-všečkom, ter s tem izboljšati interakcijo in zbrati podatke za personalizacijo vsebin in statistiko.
 
 - **Način implementacije:**
-V frontend aplikaciji se pri vsaki novici prikažeta ikoni za všečkaj in ne-všečkaj, implementirani znotraj komponente NewsDetail.js.
-Ob kliku uporabnik pošlje zahtevek na POST /api/likes/:newsId z označeno vrednostjo (like: true ali false) in JWT tokenom v Authorization headerju.
-Backend preveri JWT (prek middleware), nato v zbirki likes poišče ali obstaja zapis za danega uporabnika in novico:
-
-če obstaja, ga posodobi;
-
-če ne obstaja, ga ustvari.
-Backend vrne posodobljeno število glasov.
-Frontend na podlagi odziva osveži števec in stanje gumba (npr. obarvana ikona, če je že glasoval).
+Gumba 👍 in 👎 sta del komponente NewsDetail.js.
+Klik pošlje POST /api/likes/:newsId z vrednostjo in JWT tokenom v Authorization headerju. Backend preveri avtorizacijo, shrani ali posodobi glas v zbirki likes in vrne novo stanje. Frontend takoj osveži prikaz.
 
 - **Način uporabe:**
-Uporabnik klikne na možnost “Login” v navigaciji, vnese e-poštni naslov in geslo ter klikne “Login”.
-Po uspešni prijavi je preusmerjen na glavno stran ali osebni profil. Uporabniški token ostane shranjen za trajanje seje.
+Prijavljen uporabnik klikne 👍 ali 👎 pod novico. Sistem shrani glas in osveži števec. Neprijavljeni uporabniki nimajo dostopa do te funkcije.
+
+
+
+### Komentiranje novic
+- **Namen implementacije:** Omogočiti uporabnikom izražanje mnenja o posamezni novici ter spodbujanje interakcije med uporabniki.
+
+- **Način implementacije:**
+Obrazec za komentar je del komponente NewsDetail.js. Ob oddaji se pošlje zahtevek na **POST /api/comments/news/:newsId** skupaj z vsebino komentarja in JWT tokenom v Authorization headerju. Backend shrani komentar v MongoDB s pripadajočim uporabnikom in novico. Komentarji se nato pridobijo z **GET /api/comments/news/:newsId**
+
+- **Način uporabe:**
+Prijavljen uporabnik vnese komentar pod novico in klikne **“Pošlji”**. Komentar se prikaže takoj pod obstoječimi komentarji.
+
+
 
 
 
