@@ -46,11 +46,11 @@ Prijavljen uporabnik vnese komentar pod novico in klikne **“Pošlji”**. Kome
 - **Namen implementacije:** Uporabnikom omogočiti shranjevanje priljubljenih novic za kasnejši ogled, tudi brez internetne povezave.
 
 - **Način implementacije:**
-Gumb za zaznamek se nahaja v komponenti NewsItem.js in pošlje zahtevek na POST /api/bookmarks/:newsId z JWT tokenom. Backend shrani povezavo med uporabnikom in novico v zbirko bookmarks.
-Frontend prikazuje zaznamovane novice prek GET /api/bookmarks in dodatno shranjuje te novice v AsyncStorage, da so dostopne tudi brez povezave.
+Gumb za zaznamek se nahaja v komponenti NewsItem.js in pošlje zahtevek na **POST /api/bookmarks/:newsId** z JWT tokenom. Backend shrani povezavo med uporabnikom in novico v zbirko bookmarks.
+Frontend prikazuje zaznamovane novice prek GET /api/bookmarks in dodatno shranjuje te novice v **AsyncStorage**, da so dostopne tudi brez povezave.
 
 - **Način uporabe:**
-Prijavljen uporabnik klikne ikono zaznamka pri novici. Novico si kasneje lahko ogleda v svojem profilu ali v zavihku »Priljubljene«.
+Prijavljen uporabnik klikne ikono zaznamka pri novici. Novico si kasneje lahko ogleda v zavihku **»Priljubljene«**.
 
 
 
